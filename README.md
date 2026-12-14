@@ -17,7 +17,7 @@ I design and build complete modules **from scratch to production**, with a high 
 
 My interest in development started as a kid running video game servers, and I formalised it with vocational degrees in IT systems and networks (SMR) and web application development (DAW).
 
-> *Just a guy who loves solving problems. The bot that always finds a way.* 🤖
+> *Just a guy who loves solving problems.*
 
 ## ⚡ What I do day to day
 
